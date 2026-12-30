@@ -1,0 +1,114 @@
+Vermeer 利用規約 / Vermeer License Agreement
+
+Copyright (c) 2026 Moyako Dev Studio. All rights reserved.
+
+================================================================
+日本語
+================================================================
+
+Vermeer(以下「本ソフト」)は、Moyako Dev Studio(以下「Moyako」)が著作権を持つソフトウェアです。
+本ソフトをインストール・使用した時点で、この規約に同意したものとします。
+
+1. 使ってよいこと
+   本ソフトは無料で使えます。個人でも仕事でも使えます。
+   本ソフトで作った動画や画像・音声は、あなたのものです。公開も、
+   収益化も、あなたの自由です。
+
+2. してはいけないこと
+   Moyako の書面による許可なく、次のことをしてはいけません。
+   (1) 本ソフトのコピーを、他の人へ配ること(インターネット上への
+       掲載を含む)。配布は、Moyako が示す入手先から行います。
+   (2) 本ソフトを改変すること、改変したものを配ること。
+   (3) 本ソフトを、売ること、貸すこと、有料サービスの一部にすること。
+   (4) 本ソフトの仕組みを解析して、ソースコードを取り出すこと
+       (法令が認める範囲を除く)。
+
+3. 同梱されている他のソフトウェア
+   本ソフトには、FFmpeg(GPLv3)など、他の作者のソフトウェアが
+   含まれます。それぞれは、それぞれのライセンスに従います。
+   インストール先の licenses フォルダーに、その全文があります。
+   第2項の制限は、それらのソフトウェアには及びません。それらを
+   使う・配る権利は、それぞれのライセンスが定めるとおりです。
+
+4. あなたの素材とデータ
+   本ソフトは、元の動画・画像・音声を書き換えません。編集の内容は
+   プロジェクトに保存され、書き出すときにだけ、元の素材から新しい
+   ファイルが作られます。
+   本ソフトは、あなたの素材を外へ送りません。通信するのは、次の
+   場合だけです。
+   (1) 新しい版があるかどうかの確認(配布元の GitHub から、新しい版の
+       情報を受け取ります。素材やプロジェクトは送りません。接続した
+       事実と通信元のアドレスは、通信の性質上、配布元から見えます)。
+   (2) 自動字幕を使うときの、言語データの取得(あなたが求めたときだけ)。
+
+5. 保証と責任
+   本ソフトは「現状のまま」提供されます。動作、特定の目的への適合、
+   動画やデータが失われないことを、Moyako は保証しません。
+   大切な素材は、本ソフトの使用にかかわらず、必ずバックアップを
+   とってください。
+   法令が認める範囲で、本ソフトの使用または使用できないことから
+   生じた損害について、Moyako は責任を負いません。
+
+6. 書き出し形式と特許
+   H.264 など、書き出しや読み込みに使う形式には、第三者の特許が関わる
+   ことがあります。お住まいの地域の法令に従って使ってください。
+
+7. 規約の変更と準拠法
+   更新版には、更新版の規約が付くことがあります。
+   この規約は日本の法律に従います。
+
+================================================================
+English
+================================================================
+
+Vermeer ("the Software") is software copyrighted by Moyako Dev Studio ("Moyako"). By
+installing or using it you agree to these terms.
+
+1. What you may do
+   The Software is free to use, for personal and professional work. The
+   videos, images and audio you make with it belong to you; publishing
+   and monetising them is entirely up to you.
+
+2. What you may not do
+   Without Moyako's written permission, you may not:
+   (1) give copies of the Software to others, including posting it on
+       the internet (it is distributed from the place Moyako names);
+   (2) modify the Software, or distribute a modified version;
+   (3) sell or rent the Software, or make it part of a paid service;
+   (4) reverse engineer it to extract source code, except where the law
+       allows it.
+
+3. Other software that comes with it
+   The Software includes software by other authors, such as FFmpeg
+   (GPLv3). Each is under its own licence, whose full text is in the
+   "licenses" folder of the installation. The limits in section 2 do not
+   apply to them; your rights to use and share them are those their own
+   licences give.
+
+4. Your footage and data
+   The Software never rewrites your original video, image or audio files.
+   Edits are saved in the project; a new file is made from the originals
+   only when you export.
+   The Software does not send your footage anywhere. It connects to the
+   internet only to:
+   (1) check whether a new version exists (it receives the new version's
+       details from GitHub, where it is distributed, and sends no footage
+       or projects; by the nature of a connection, GitHub can see that
+       you connected and from which address);
+   (2) fetch language data when you use automatic captions (only when
+       you ask for it).
+
+5. Warranty and liability
+   The Software is provided "as is". Moyako does not guarantee that
+   it works, that it fits a particular purpose, or that no video or data
+   will be lost. Always keep backups of footage that matters.
+   To the extent the law allows, Moyako is not liable for damage
+   arising from using, or being unable to use, the Software.
+
+6. Export formats and patents
+   Formats such as H.264 may involve third-party patents. Use them in
+   accordance with the law where you live.
+
+7. Changes and governing law
+   An update may come with its own terms. These terms are governed by
+   the laws of Japan.

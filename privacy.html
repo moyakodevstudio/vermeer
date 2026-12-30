@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>プライバシー — Vermeer</title>
+  <link rel="icon" href="favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="brand" href="index.html"><img class="brand__icon" src="img/logo.png" alt="" width="32" height="32">Vermeer</a>
+    <nav class="site-nav" aria-label="メニュー">
+      <a href="index.html">ダウンロード</a>
+      <a href="guide.html">はじめての使い方</a>
+      <a href="howto.html">やりたいこと別</a>
+    </nav>
+  </div>
+</header>
+
+<main class="doc">
+  <h1>プライバシー</h1>
+  <p>Vermeer は、あなたの動画・画像・音声・プロジェクトのファイルを、外へ送りません。アカウントも要りません。使い方を集める仕組み(解析)も入れていません。</p>
+
+  <h2>ソフトが通信するのは、次の場合だけです</h2>
+  <table>
+    <tr><th>いつ</th><th>どこへ</th><th>何を</th></tr>
+    <tr>
+      <td>起動したとき(「設定」→「更新」で「しない」にできます)と、「更新を確認」を押したとき</td>
+      <td>github.com(このソフトの配布先)</td>
+      <td>新しいバージョンの情報を<strong>受け取ります</strong>。こちらからは、素材もプロジェクトも送りません。</td>
+    </tr>
+    <tr>
+      <td>「更新する」を押したとき</td>
+      <td>github.com</td>
+      <td>新しいバージョンのインストーラーを<strong>受け取ります</strong>。正しいものか確かめてから入れます。</td>
+    </tr>
+    <tr>
+      <td>「自動字幕」か「文字起こしでカット」をはじめて使うとき</td>
+      <td>huggingface.co</td>
+      <td>字幕を作るための言語データ(約490MB)を<strong>受け取ります</strong>。素材は送りません。</td>
+    </tr>
+    <tr>
+      <td>美肌の範囲で「顔と体」をはじめて選んだとき</td>
+      <td>storage.googleapis.com</td>
+      <td>体の肌を見つけるためのデータ(約16MB)を<strong>受け取ります</strong>。素材は送りません。</td>
+    </tr>
+    <tr>
+      <td>「Claude と連携」をオンにして、Claude Desktop から頼んだとき(はじめはオフです)</td>
+      <td>Anthropic(Claude Desktop を通して)</td>
+      <td>字幕の文字、クリップの並びと長さ、目印の名前を<strong>送ります</strong>。動画・音声・画像、ファイル名やフォルダーの場所は送りません。</td>
+    </tr>
+  </table>
+  <p>通信するとき、IP アドレスと接続した日時は、相手のサーバーから見えます。</p>
+  <p>「読み上げ」と「声を変える」は、あなたのパソコンに入れた別のソフト(VOICEVOX など)を使います。文章も声も、パソコンの外へは送りません。</p>
+
+  <h2>インターネットなしでも使えます</h2>
+  <p>読み込み、編集、保存、書き出しは、つながっていなくてもできます。</p>
+
+  <h2>データの置き場所</h2>
+  <ul>
+    <li>プロジェクトと自動保存: <code>%APPDATA%\com.moyakodevstudio.vermeer</code></li>
+    <li>プレビュー用の軽い複製など: <code>%LOCALAPPDATA%\com.moyakodevstudio.vermeer</code></li>
+  </ul>
+  <p>更新やアンインストールをしても消えません。アンインストールの画面で「アプリケーションデータを削除する」にチェックを入れたときだけ消えます。</p>
+</main>
+<footer class="site-footer">
+  <p>Vermeer · Copyright (c) 2026 Moyako Dev Studio</p>
+  <p>
+    <a href="license.html">利用規約</a> ·
+    <a href="privacy.html">プライバシー</a> ·
+    <a href="guide.html#report">不具合の報告・質問</a> ·
+    <a href="oss.html">ライセンス情報</a>
+  </p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>使っているソフトウェアと FFmpeg のソース — Vermeer</title>
+  <link rel="icon" href="favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="brand" href="index.html"><img class="brand__icon" src="img/logo.png" alt="" width="32" height="32">Vermeer</a>
+    <nav class="site-nav" aria-label="メニュー">
+      <a href="index.html">ダウンロード</a>
+      <a href="guide.html">はじめての使い方</a>
+      <a href="howto.html">やりたいこと別</a>
+    </nav>
+  </div>
+</header>
+
+<main class="doc">
+  <h1>使っているソフトウェアと FFmpeg のソース</h1>
+  <p>Vermeer は、たくさんのオープンソースのソフトウェアの上に作られています。それぞれの作者とライセンスに感謝します。ライセンスの全文は、インストール先の <code>licenses</code> フォルダー(<code>NOTICE.txt</code>)に入っています。</p>
+
+  <h2>主なもの</h2>
+  <table>
+    <tr><th>名前</th><th>使いみち</th><th>ライセンス</th></tr>
+    <tr><td>FFmpeg(と ffprobe)</td><td>動画・音声の読み込みと書き出し。<strong>別のプログラムとして起動</strong>しています(Vermeer の中に組み込んではいません)</td><td>GNU GPL v3</td></tr>
+    <tr><td>whisper.cpp / Whisper の言語データ</td><td>自動字幕</td><td>MIT</td></tr>
+    <tr><td>MediaPipe(Google)</td><td>顔と肌の位置の検出(美肌、顔のぼかし)</td><td>Apache-2.0</td></tr>
+    <tr><td>Tauri、React ほか</td><td>アプリの土台と画面</td><td>MIT / Apache-2.0 など</td></tr>
+  </table>
+  <p>Vermeer が使っている Rust のライブラリ 285 個と npm のパッケージ 12 個のすべての名前とライセンス文は <code>NOTICE.txt</code> にあります。</p>
+
+  <h2 id="ffmpeg">FFmpeg のソースコード</h2>
+  <p>Vermeer に入っている FFmpeg と ffprobe は、<a href="https://www.gyan.dev/ffmpeg/builds/">gyan.dev</a> が作った「essentials」ビルド(バージョン 8.1.1、Windows 64ビット)を、手を加えずにそのまま使っています。GNU GPL v3 のもとで配られています。</p>
+  <ul>
+    <li><strong>FFmpeg 本体のソース</strong>(この版そのもの): <a href="https://github.com/FFmpeg/FFmpeg/commit/239f2c733d">github.com/FFmpeg/FFmpeg のコミット 239f2c733d</a>。同じものを、この配布先にも置いています: <a href="https://github.com/moyakodevstudio/vermeer/releases/tag/ffmpeg-source">FFmpeg のソース一式</a>。</li>
+    <li><strong>含まれているライブラリのソース</strong>と、組み立てに使われた手順・修正も、同じ場所に置いています。一つひとつの版と、その調べ方は、そこの <code>LIBRARIES.txt</code> にあります。</li>
+    <li><strong>ビルドの設定</strong>(どのライブラリを含めたか)は、インストール先の <code>licenses\FFmpeg-SOURCE.txt</code> にあります。</li>
+    <li>各ライブラリのプロジェクトのページは、下の表のとおりです。</li>
+  </ul>
+  <div class="note">
+    <p><strong>ソースを求めるとき</strong>: 上のどれでも手に入らないソースが必要な場合は、<a href="https://github.com/moyakodevstudio/vermeer/issues">Issues</a> でお知らせください。Vermeer に入っている FFmpeg のビルドが使っているライブラリのソースを、少なくとも3年間、提供します。</p>
+  </div>
+
+  <table>
+    <tr><th>ライブラリ</th><th>入手先</th></tr>
+    <tr><td>x264(H.264)</td><td><a href="https://www.videolan.org/developers/x264.html">videolan.org/developers/x264</a></td></tr>
+    <tr><td>x265(H.265)</td><td><a href="https://www.videolan.org/developers/x265.html">videolan.org/developers/x265</a></td></tr>
+    <tr><td>libvpx、libwebp</td><td><a href="https://www.webmproject.org/code/">webmproject.org/code</a></td></tr>
+    <tr><td>libaom(AV1)</td><td><a href="https://aomedia.googlesource.com/aom/">aomedia.googlesource.com/aom</a></td></tr>
+    <tr><td>OpenJPEG</td><td><a href="https://www.openjpeg.org/">openjpeg.org</a></td></tr>
+    <tr><td>Xvid</td><td><a href="https://www.xvid.com/">xvid.com</a></td></tr>
+    <tr><td>libass、FreeType、FriBidi、HarfBuzz、Fontconfig、Cairo</td><td><a href="https://github.com/libass/libass">libass</a> · <a href="https://freetype.org/">freetype.org</a> · <a href="https://github.com/fribidi/fribidi">fribidi</a> · <a href="https://github.com/harfbuzz/harfbuzz">harfbuzz</a> · <a href="https://www.freedesktop.org/wiki/Software/fontconfig/">fontconfig</a> · <a href="https://www.cairographics.org/">cairo</a></td></tr>
+    <tr><td>vid.stab、libvmaf、zimg</td><td><a href="https://github.com/georgmartius/vid.stab">vid.stab</a> · <a href="https://github.com/Netflix/vmaf">vmaf</a> · <a href="https://github.com/sekrit-twc/zimg">zimg</a></td></tr>
+    <tr><td>SRT、libssh、ZeroMQ</td><td><a href="https://github.com/Haivision/srt">srt</a> · <a href="https://www.libssh.org/">libssh.org</a> · <a href="https://zeromq.org/">zeromq.org</a></td></tr>
+    <tr><td>GnuTLS、GMP、libiconv</td><td><a href="https://www.gnutls.org/">gnutls.org</a> · <a href="https://gmplib.org/">gmplib.org</a> · <a href="https://www.gnu.org/software/libiconv/">libiconv</a></td></tr>
+    <tr><td>libxml2、xz(lzma)、zlib、bzip2</td><td><a href="https://gitlab.gnome.org/GNOME/libxml2">libxml2</a> · <a href="https://tukaani.org/xz/">tukaani.org/xz</a> · <a href="https://zlib.net/">zlib.net</a> · <a href="https://sourceware.org/bzip2/">bzip2</a></td></tr>
+    <tr><td>SDL2、OpenAL Soft</td><td><a href="https://libsdl.org/">libsdl.org</a> · <a href="https://openal-soft.org/">openal-soft.org</a></td></tr>
+    <tr><td>音声: LAME(MP3)、Opus、Vorbis、Theora、Speex、GSM、OpenCORE AMR、VO-AMRWBENC、Rubber Band、game-music-emu、libopenmpt</td><td><a href="https://lame.sourceforge.io/">lame</a> · <a href="https://opus-codec.org/">opus-codec.org</a> · <a href="https://xiph.org/">xiph.org</a> · <a href="https://www.speex.org/">speex.org</a> · <a href="https://www.quut.com/gsm/">quut.com/gsm</a> · <a href="https://opencore-amr.sourceforge.io/">opencore-amr</a> · <a href="https://breakfastquay.com/rubberband/">rubberband</a> · <a href="https://github.com/libgme/game-music-emu">game-music-emu</a> · <a href="https://lib.openmpt.org/">libopenmpt</a></td></tr>
+    <tr><td>ハードウェア支援: nv-codec-headers、AMF、oneVPL、AviSynth+</td><td><a href="https://github.com/FFmpeg/nv-codec-headers">nv-codec-headers</a> · <a href="https://github.com/GPUOpen-LibrariesAndSDKs/AMF">AMF</a> · <a href="https://github.com/intel/libvpl">libvpl</a> · <a href="https://github.com/AviSynth/AviSynthPlus">AviSynthPlus</a></td></tr>
+  </table>
+
+  <p class="small">FFmpeg は、FFmpeg プロジェクト(Fabrice Bellard が開始)の商標です。</p>
+</main>
+<footer class="site-footer">
+  <p>Vermeer · Copyright (c) 2026 Moyako Dev Studio</p>
+  <p>
+    <a href="license.html">利用規約</a> ·
+    <a href="privacy.html">プライバシー</a> ·
+    <a href="guide.html#report">不具合の報告・質問</a> ·
+    <a href="oss.html">ライセンス情報</a>
+  </p>
+</footer>
+
+</body>
+</html>

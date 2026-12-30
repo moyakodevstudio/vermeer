@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>はじめての使い方 — Vermeer</title>
+  <meta name="description" content="Vermeer のインストールから、動画を1本作って書き出すまでを、順番に説明します。">
+  <link rel="icon" href="favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="brand" href="index.html"><img class="brand__icon" src="img/logo.png" alt="" width="32" height="32">Vermeer</a>
+    <nav class="site-nav" aria-label="メニュー">
+      <a href="index.html">ダウンロード</a>
+      <a href="guide.html" aria-current="page">はじめての使い方</a>
+      <a href="howto.html">やりたいこと別</a>
+    </nav>
+  </div>
+</header>
+
+<main class="doc">
+  <h1>はじめての使い方</h1>
+  <p>インストールから、動画を1本作るまでを順番に説明します。写真の赤い枠と黄色い数字は、見る場所の目印です。</p>
+
+  <nav class="toc" aria-label="目次">
+    <ol>
+      <li><a href="#install">インストール</a></li>
+      <li><a href="#first">動画を1本つくる</a></li>
+      <li><a href="#save">保存・バックアップ</a></li>
+      <li><a href="#faq">こまったとき</a></li>
+    </ol>
+  </nav>
+
+  <div class="note">
+    <p>元の動画は書き換わりません。まちがえたら <kbd>Ctrl</kbd>+<kbd>Z</kbd> で戻せます。</p>
+    <p>アプリの中の<strong>「設定」→「チュートリアル」</strong>でも、案内どおりに押して覚えられます。全部の機能を順番に試すなら<strong>「設定」→「機能ガイド」</strong>です。</p>
+  </div>
+
+  <h2 id="install">1. インストール</h2>
+  <ol class="steps">
+    <li><a href="index.html">トップページ</a>で「ダウンロード」を押し、<code>Vermeer-setup.exe</code> を保存します。</li>
+    <li>保存したファイルをダブルクリックします。</li>
+    <li>青い画面で「WindowsによってPCが保護されました」と出たら、<strong>「詳細情報」</strong>を押し、出てきた<strong>「実行」</strong>を押します。ウイルスが見つかったという意味ではありません。</li>
+    <li>「同意する」を押して、あとは「次へ」で進めます。</li>
+  </ol>
+  <p>消すときは、Windows の「設定」→「アプリ」→「インストールされているアプリ」で「Vermeer」を削除します。作ったプロジェクトは残ります。</p>
+  <p>新しいバージョンが出ると、起動したときに案内が出ます。「更新する」を押すだけです。</p>
+
+  <h2 id="first">2. 動画を1本つくる</h2>
+  <figure>
+    <img src="img/overview.webp" width="1400" height="875" alt="編集画面。1メニュー、2左のパネル、3プレビュー、4設定パネル、5タイムライン" loading="lazy">
+    <figcaption>編集画面。1 メニュー / 2 素材を選ぶところ / 3 プレビュー(いまの映像) / 4 設定 / 5 タイムライン(素材を時間の順に並べるところ)</figcaption>
+  </figure>
+
+  <h3>① プロジェクトをつくる</h3>
+  <p>起動して出る一覧で<strong>「新規作成」</strong>を押します。「プロジェクト」とは、1本の動画の編集内容をまとめたものです。</p>
+  <figure>
+    <img src="img/s_p01_list.webp" width="1400" height="875" alt="プロジェクト一覧。新規作成ボタンとプロジェクトのカード" loading="lazy">
+  </figure>
+
+  <h3>② 動画を読み込む</h3>
+  <p>左の「メディア」を開いて<strong>「読み込み」</strong>を押し、動画・画像・音声のファイルを選びます。Vermeer の画面へドラッグしても読み込めます。</p>
+  <figure>
+    <img src="img/s_m01_media.webp" width="1400" height="612" alt="メディアパネル。1が読み込みボタン、2が画面を録画ボタン、3が読み込んだ素材" loading="lazy">
+    <figcaption>1 読み込み / 2 画面を録画 / 3 読み込んだ素材</figcaption>
+  </figure>
+
+  <h3>③ タイムラインに置く</h3>
+  <p>読み込んだ素材を<strong>ダブルクリック</strong>します。タイムラインに帯(クリップ)が置かれます。2本目は1本目のうしろに、3本目は2本目のうしろに、順に並びます。好きな位置に置きたいときは、ドラッグします。帯はドラッグで動かせて、端をドラッグすると長さが変わります。上の段に置いた映像は、下の段の映像の手前に重なります。</p>
+  <figure>
+    <img src="img/s_b03_two.webp" width="1400" height="875" alt="2つの動画が、前後につながってタイムラインに並んでいる" loading="lazy">
+  </figure>
+
+  <h3>④ 再生して見る</h3>
+  <p>プレビューの下の再生ボタンか <kbd>Space</kbd> で再生・停止します。タイムラインの縦の線(再生ヘッド)が、いま見ている位置です。目盛りをクリックすると、その位置に移ります。</p>
+
+  <h3>⑤ いらないところを切る</h3>
+  <ol class="steps">
+    <li>切りたい位置に、再生ヘッドを動かします。</li>
+    <li>切りたいクリップをクリックして選びます。</li>
+    <li>タイムラインの上の<strong>「分割」</strong>を押します。クリップが2つに分かれます。</li>
+    <li>いらないほうを選んで、<kbd>Delete</kbd> を押します。</li>
+  </ol>
+  <figure>
+    <img src="img/s_b04_split_before.webp" width="1400" height="283" alt="再生ヘッドを動かしたところ。「分割」ボタンが赤い枠で示されている" loading="lazy">
+    <figcaption>1 「分割」を押します</figcaption>
+  </figure>
+  <p>消したところは、うしろのクリップが前に詰まります。空けておきたいときは、クリップを右クリックして「削除（空白を残す）」を押します。</p>
+  <p><strong>前やうしろをまるごと切るとき</strong>は、残したい場面の始まりで <kbd>Q</kbd>、終わりで <kbd>W</kbd> を押します。<kbd>Q</kbd> は再生ヘッドより前を、<kbd>W</kbd> はうしろを切り落とします。</p>
+
+  <h3 id="export">⑥ 動画のファイルにする(書き出し)</h3>
+  <ol class="steps">
+    <li>右上の<strong>「書き出し」</strong>を押します。</li>
+    <li>設定を選びます(下の表。迷ったら、そのままで大丈夫です)。</li>
+    <li><strong>「書き出す…」</strong>を押し、保存する場所と名前を決めます。</li>
+    <li>終わると音が鳴り、通知が出ます。途中でやめるときは「キャンセル」を押します。</li>
+  </ol>
+  <figure class="shot--dialog">
+    <img src="img/s_j_export1.webp" width="690" height="687" alt="書き出しの画面" loading="lazy">
+  </figure>
+  <table>
+    <tr><th>項目</th><th>選びかた</th></tr>
+    <tr><td>種類</td><td>ふつうは「動画」。音だけなら「音声のみ」。切ってつないだだけの動画なら、<a href="howto.html#copy">「ストリームコピー」</a>が速く終わります。</td></tr>
+    <tr><td>音の大きさ</td><td>YouTube などに出すなら<strong>「配信向けにそろえる」</strong>。小さすぎる音や大きすぎる音を、ちょうどよくします。</td></tr>
+    <tr><td>範囲</td><td>「全体」か、選んだクリップだけか。</td></tr>
+    <tr><td>大きさ</td><td>「そのまま」なら、編集中の動画と同じ大きさです。</td></tr>
+    <tr><td>フレームレート</td><td>「そのまま」で大丈夫です。</td></tr>
+    <tr><td>画質</td><td>迷ったら<strong>「高画質」</strong>。「軽い」はファイルが小さくなります。「無劣化」は画質を落としませんが、数分の動画でも数GBになります。</td></tr>
+    <tr><td>ファイル形式</td><td>ふつうは <strong>.mp4</strong>。</td></tr>
+    <tr><td>処理に使う装置・映像の形式</td><td>ふつうは変えなくて大丈夫です。</td></tr>
+  </table>
+
+  <p>
+    <a class="button button--quiet" href="howto.html">次は、やりたいこと別の使い方</a>
+  </p>
+
+  <h2 id="save">3. 保存・バックアップ</h2>
+  <ul>
+    <li><strong>自動保存</strong>: 画面の上に、最後に保存した時刻が出ます。いますぐ保存するには <kbd>Ctrl</kbd>+<kbd>S</kbd>。間隔は「設定」→「自動保存」で変えられます。</li>
+    <li><strong>突然終わったとき</strong>: 開き直して「プロジェクト一覧」から、自動保存に戻せます。</li>
+    <li><strong>素材のファイルを動かした・名前を変えたとき</strong>: 画面の上の「リンク切れ」を押して、ファイルを選び直します。</li>
+    <li><strong>ほかのパソコンへ移す</strong>: 「ファイル」→「素材ごと保存」で、プロジェクトと素材を1つのフォルダーにまとめます。そのフォルダーを移します。</li>
+    <li><strong>プレビューが重いとき</strong>: プレビュー右上の「1:1」を「1/2」か「1/4」にします。書き出しの画質は変わりません。</li>
+  </ul>
+
+  <h2 id="faq">4. こまったとき</h2>
+  <ul>
+    <li><strong>動画が読み込めない</strong>: ファイルの種類と入手元を、下の報告先に教えてください。</li>
+    <li><strong>書き出しが遅い</strong>: 画質を「標準」か「高画質」にします。ぼかしや美肌が多いほど時間がかかります。</li>
+    <li><strong>プレビューがカクつく</strong>: プレビュー右上の「1:1」を「1/2」にします。</li>
+    <li><strong>美肌が変わらない</strong>: 顔が見つかっていません。顔が大きく映る場面で試してください。</li>
+    <li id="report"><strong>不具合の報告・質問</strong>: <a href="https://github.com/moyakodevstudio/vermeer/issues">不具合の報告ページ</a>へ(書き込むには GitHub のアカウントが必要です)。何をしたら、どうなったかを書いてください。素材や個人の情報は書かないでください。</li>
+    <li><strong>前の版に戻したいとき</strong>: <a href="https://github.com/moyakodevstudio/vermeer/releases">過去のバージョン</a>から選べます。</li>
+  </ul>
+</main>
+<footer class="site-footer">
+  <p>Vermeer · Copyright (c) 2026 Moyako Dev Studio</p>
+  <p>
+    <a href="license.html">利用規約</a> ·
+    <a href="privacy.html">プライバシー</a> ·
+    <a href="guide.html#report">不具合の報告・質問</a> ·
+    <a href="oss.html">ライセンス情報</a>
+  </p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>やりたいこと別の使い方 — Vermeer</title>
+  <meta name="description" content="ぼかし、字幕、まとめてカット、画面の録画、声の変換など、Vermeer の使い方をやりたいことから探せます。">
+  <link rel="icon" href="favicon.png">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("js");setTimeout(function(){if(!window.vmShown)document.documentElement.classList.remove("js")},3000)</script>
+</head>
+<body class="howto">
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="brand" href="index.html"><img class="brand__icon" src="img/logo.png" alt="" width="32" height="32">Vermeer</a>
+    <nav class="site-nav" aria-label="メニュー">
+      <a href="index.html">ダウンロード</a>
+      <a href="guide.html">はじめての使い方</a>
+      <a href="howto.html" aria-current="page">やりたいこと別</a>
+    </nav>
+  </div>
+</header>
+
+<main class="doc">
+  <div class="howto__intro rise">
+  <h1><span>やりたいこと別の</span><wbr><span>使い方</span></h1>
+  <p>知りたいところを選んでください。はじめて使う方は、先に<a href="guide.html">はじめての使い方</a>をどうぞ。</p>
+  </div>
+
+  <nav class="picks" aria-label="目次">
+    <div class="pick pick--big rise" style="--d:0.00s">
+      <a class="pick__face" href="#cut"><span class="pick__media" aria-hidden="true"><video data-film muted loop playsinline preload="none" poster="img/w_cut.webp" src="video/w_cut.mp4" width="800" height="500" aria-hidden="true"></video></span><span class="pick__title">切る</span></a>
+      <ul><li><a href="#cut-many">いらない間や「えー」を、まとめて切る</a></li><li><a href="#scenes">場面の変わり目で分ける</a></li></ul>
+    </div>
+    <div class="pick pick--big rise" style="--d:0.08s">
+      <a class="pick__face" href="#text"><span class="pick__media" aria-hidden="true"><video data-film muted loop playsinline preload="none" poster="img/w_text.webp" src="video/w_text.mp4" width="800" height="500" aria-hidden="true"></video></span><span class="pick__title">文字・字幕</span></a>
+      <ul><li><a href="#title">文字を入れる</a></li><li><a href="#captions">話し声から字幕を作る</a></li></ul>
+    </div>
+    <div class="pick pick--big rise" style="--d:0.16s">
+      <a class="pick__face" href="#hide"><span class="pick__media" aria-hidden="true"><video data-film muted loop playsinline preload="none" poster="img/w_follow.webp" src="video/w_follow.mp4" width="800" height="500" aria-hidden="true"></video></span><span class="pick__title">隠す・目立たせる</span></a>
+      <ul><li><a href="#blur">一部だけ、ぼかす・モザイクにする</a></li><li><a href="#faces">映った顔を、まとめてぼかす</a></li><li><a href="#shapes">矢印や丸で示す</a></li></ul>
+    </div>
+    <div class="pick pick--big rise" style="--d:0.24s">
+      <a class="pick__face" href="#look"><span class="pick__media" aria-hidden="true"><video data-film muted loop playsinline preload="none" poster="img/w_color.webp" src="video/w_color.mp4" width="800" height="500" aria-hidden="true"></video></span><span class="pick__title">音・速さ・見た目</span></a>
+      <ul><li><a href="#adjust">音量・速さ・大きさを変える</a></li><li><a href="#mixer">トラックごとの音量をそろえる</a></li><li><a href="#effects">効果をつける</a></li><li><a href="#packs">配布されている素材を入れる</a></li><li><a href="#ratio">縦型や正方形にする</a></li><li><a href="#details">もっと細かく</a></li></ul>
+    </div>
+    <div class="pick rise" style="--d:0.00s">
+      <a class="pick__face" href="#record"><span class="pick__media" aria-hidden="true"><img src="img/s_k_record.webp" alt="" loading="lazy"></span><span class="pick__title">録画・録音</span></a>
+      <ul><li><a href="#screen">パソコンの画面を録画する</a></li><li><a href="#voice">ナレーションを録音する</a></li></ul>
+    </div>
+    <div class="pick rise" style="--d:0.08s">
+      <a class="pick__face" href="#voices"><span class="pick__media" aria-hidden="true"><span class="wave"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i><i style="--i:12"></i><i style="--i:13"></i><i style="--i:14"></i><i style="--i:15"></i><i style="--i:16"></i><i style="--i:17"></i></span></span><span class="pick__title">声</span></a>
+      <ul><li><a href="#convert">動画の声を、別の声に変える</a></li><li><a href="#speak">字幕を読み上げる</a></li></ul>
+    </div>
+    <div class="pick rise" style="--d:0.16s">
+      <a class="pick__face" href="#repeat"><span class="pick__media" aria-hidden="true"><img src="img/s_action_steps.webp" alt="" loading="lazy"></span><span class="pick__title">同じ作業をくり返す</span></a>
+      <ul><li><a href="#actions">同じ加工を、ほかの動画にも使う</a></li><li><a href="#batch">何本もの動画を、まとめて処理する</a></li><li><a href="#reuse">設定や編集を使い回す</a></li><li><a href="#claude">Claude に話しかけて編集する</a></li></ul>
+    </div>
+    <div class="pick rise" style="--d:0.24s">
+      <a class="pick__face" href="#output"><span class="pick__media" aria-hidden="true"><img src="img/s_j_export1.webp" alt="" loading="lazy"></span><span class="pick__title">書き出す・投稿する</span></a>
+      <ul><li><a href="#queue">何本も続けて書き出す(予約)</a></li><li><a href="#copy">切っただけの動画を、速く書き出す</a></li><li><a href="#size">ファイルの大きさを決めて書き出す</a></li><li><a href="#chapters">YouTube のチャプターを作る</a></li><li><a href="#still">いまの1コマを画像で保存する</a></li></ul>
+    </div>
+  </nav>
+  <p class="keys-note"><a href="#keys">ショートカットの一覧</a></p>
+
+  <nav class="chips" aria-label="章"><a href="#cut">切る</a><a href="#text">文字・字幕</a><a href="#hide">隠す・目立たせる</a><a href="#look">音・速さ・見た目</a><a href="#record">録画・録音</a><a href="#voices">声</a><a href="#repeat">同じ作業をくり返す</a><a href="#output">書き出す・投稿する</a><a href="#keys">ショートカット</a></nav>
+
+<section class="chapter">
+  <header class="chapter__head chapter__head--film rise">
+    <div>
+      <p class="chapter__no">01</p>
+      <h2 id="cut">切る</h2>
+    </div>
+    <figure class="screen"><video data-film muted loop playsinline preload="none" poster="img/w_cut.webp" src="video/w_cut.mp4" width="800" height="500" aria-label="分割して切る操作の録画"></video></figure>
+  </header>
+  <section class="topic rise">
+  <h3 id="cut-many">いらない間や「えー」を、まとめて切る</h3>
+  <p>クリップを<strong>右クリック</strong>して選びます。どれも、切る前に場所を確かめられます。</p>
+  <figure>
+    <img src="img/s_l02_clip_menu.webp" width="1200" height="750" alt="クリップを右クリックして出たメニュー。まとめて切る4つの項目が赤い枠で示されている" loading="lazy">
+  </figure>
+  <table>
+    <tr><th>メニュー</th><th>切るところ</th></tr>
+    <tr><td>無音部分をカット…</td><td>音のないところ</td></tr>
+    <tr><td>「えー」「あのー」をカット…</td><td>「えー」「あのー」「うーん」などの言葉</td></tr>
+    <tr><td>文字起こしでカット…</td><td>話した言葉の一覧から、自分で選んだところ</td></tr>
+  </table>
+  <p>「えー」「あのー」は、見つかった言葉が前後の文と一緒に並びます。残す言葉は<strong>「戻す」</strong>、切る言葉は<strong>「消す」</strong>を押して、最後に「カット」を押します。聞きまちがいもあるので、一覧を見てから切ってください。</p>
+  <p>言葉を聞き取る2つは、初めてのときだけ言語データ(約490MB)をダウンロードします。素材は送りません。</p>
+  </section>
+  <section class="topic rise">
+  <h3 id="scenes">場面の変わり目で分ける</h3>
+  <p>長い動画を、映像が切り替わるところで分けます。クリップを右クリックして<strong>「場面の変わり目で分割…」</strong>を押すと、見つかった時刻が並びます。分けたくないところのチェックを外して「分割」を押します。</p>
+  <figure class="shot--dialog">
+    <img src="img/s_scenes.webp" width="690" height="434" alt="場面の変わり目で分割の画面。感度と、見つかった2か所の時刻が並んでいる" loading="lazy">
+  </figure>
+  <p>見つからない場面があるときは「感度」を上げます。細かく分かれすぎるときは下げます。</p>
+  </section>
+</section>
+
+<section class="chapter">
+  <header class="chapter__head chapter__head--film rise">
+    <div>
+      <p class="chapter__no">02</p>
+      <h2 id="text">文字・字幕</h2>
+    </div>
+    <figure class="screen"><video data-film muted loop playsinline preload="none" poster="img/w_text.webp" src="video/w_text.mp4" width="800" height="500" aria-label="字を入れる操作の録画"></video></figure>
+  </header>
+  <section class="topic rise">
+  <h3 id="title">文字を入れる</h3>
+  <ol class="steps">
+    <li>左の「テキスト」→<strong>「テキストを追加」</strong>を押します。</li>
+    <li>左の入力欄に文字を書きます。</li>
+    <li>プレビューの文字をドラッグして、位置を決めます。</li>
+    <li>「書体」で、パソコンに入っている好きなフォントを選べます。</li>
+  </ol>
+  <figure>
+    <img src="img/s_h02_text_typed.webp" width="1400" height="875" alt="入力欄に「はじめまして」と書いたところ" loading="lazy">
+  </figure>
+  </section>
+  <section class="topic rise">
+  <h3 id="captions">話し声から字幕を作る</h3>
+  <p>「テキスト」の<strong>「自動字幕」</strong>を押します。初めてのときだけ、言語データ(約490MB)をダウンロードします。素材は送りません。</p>
+  <p>できた字幕は、ふつうの文字と同じように直せます。<strong>「字幕を保存」</strong>で、字幕だけのファイル(.srt)にもできます。</p>
+  <p>字幕ファイル(.srt)をすでに持っているときは、<strong>「字幕を読み込む」</strong>で選ぶと、決まった時刻に並びます。</p>
+  </section>
+</section>
+
+<section class="chapter">
+  <header class="chapter__head chapter__head--film rise">
+    <div>
+      <p class="chapter__no">03</p>
+      <h2 id="hide">隠す・目立たせる</h2>
+    </div>
+    <figure class="screen"><video data-film muted loop playsinline preload="none" poster="img/w_follow.webp" src="video/w_follow.mp4" width="800" height="500" aria-label="ぼかしが追いかける操作の録画"></video></figure>
+  </header>
+  <section class="topic rise">
+  <h3 id="blur">一部だけ、ぼかす・モザイクにする</h3>
+  <p>顔、名前、ナンバープレートなどを隠します。</p>
+  <ol class="steps">
+    <li>隠したい場面のクリップを選びます。</li>
+    <li>タイムラインの上の<strong>「ぼかし」</strong>を押します。プレビューに枠が出ます。</li>
+    <li>枠をドラッグして位置を、角の白い点で大きさを決めます。</li>
+    <li>右のパネルで、ぼかしかモザイクか、強さを選びます。</li>
+    <li>動くものを隠すときは<strong>「追跡」</strong>を押します。枠が自動で追いかけます。顔なら<strong>「顔を囲む」</strong>で枠が顔に合います。</li>
+  </ol>
+  <figure>
+    <img src="img/s_d04_tracked_5s.webp" width="1400" height="875" alt="走る赤い車を、ぼかしの枠が追いかけている" loading="lazy">
+  </figure>
+  <p>追いかけがずれた場面は、その時刻で枠をドラッグして直します。</p>
+  </section>
+  <section class="topic rise">
+  <h3 id="faces">映った顔を、まとめてぼかす</h3>
+  <p>クリップを右クリックして<strong>「顔をまとめてぼかす…」</strong>を押します。見つかった顔が並ぶので、ぼかさない人だけ外して「ぼかす」を押します。</p>
+  </section>
+  <section class="topic rise">
+  <h3 id="shapes">矢印や丸で示す</h3>
+  <p>左の「テキスト」で、<strong>「矢印」「線」「四角」「丸」</strong>のどれかを押します。プレビューに出た図形を、ドラッグで動かします。まわりの点をドラッグすると大きさが、上に伸びた点で向きが変わります。色や太さは左で選びます。</p>
+  <figure>
+    <img src="img/s_shapes.webp" width="1400" height="875" alt="海の上の船を、赤い枠で囲み、赤い矢印で指している" loading="lazy">
+  </figure>
+  </section>
+</section>
+
+<section class="chapter">
+  <header class="chapter__head chapter__head--film rise">
+    <div>
+      <p class="chapter__no">04</p>
+      <h2 id="look">音・速さ・見た目</h2>
+    </div>
+    <figure class="screen"><video data-film muted loop playsinline preload="none" poster="img/w_color.webp" src="video/w_color.mp4" width="800" height="500" aria-label="色を変える操作の録画"></video></figure>
+  </header>
+  <section class="topic rise">
+  <h3 id="adjust">音量・速さ・大きさを変える</h3>
+  <p>クリップを選ぶと、右に設定が出ます。</p>
+  <div class="gallery">
+    <figure>
+    <img src="img/s_c_audio.webp" width="460" height="550" alt="音声タブ。音量とフェード" loading="lazy">
+    </figure>
+    <figure>
+    <img src="img/s_c_speed.webp" width="460" height="550" alt="速度タブ。0.25〜4倍のボタン" loading="lazy">
+    </figure>
+    <figure>
+    <img src="img/s_c_video.webp" width="460" height="550" alt="動画タブ。位置、大きさ、回転、不透明度" loading="lazy">
+    </figure>
+  </div>
+  <ul>
+    <li><strong>音量・フェード</strong>: 「音声」タブ。フェードは、音がだんだん大きく・小さくなる長さ(秒)です。「雑音を減らす」「音量をそろえる」、声が入っている間だけ曲を小さくする「声の間だけ下げる」もここです。</li>
+    <li><strong>速さ</strong>: 「速度」タブ。0.25〜4倍。</li>
+    <li><strong>位置・大きさ・回転・切り抜き</strong>: 「動画」タブ。切り抜きは、上下左右を何%切るか、または幅と高さで決めます。</li>
+    <li><strong>明るさ・色・美肌</strong>: 「調整」タブ。</li>
+  </ul>
+  <p>元に戻すときは、タブの下の「リセット」を押します。</p>
+  </section>
+  <section class="topic rise">
+  <h3 id="mixer">トラックごとの音量をそろえる</h3>
+  <p>タイムラインの上の<strong>「ミキサー」</strong>を押すと、トラックごとの音量のつまみと、音の大きさが並びます。再生しながら動かせます。赤い印は音割れです。つまみをダブルクリックすると 0.0 に戻ります。</p>
+  </section>
+  <section class="topic rise">
+  <h3 id="effects">効果をつける</h3>
+  <ul>
+    <li><strong>フィルター</strong>(モノクロ、セピア、雨、雪など): クリップを選んで、左の「フィルター」から押します。</li>
+    <li><strong>トランジション</strong>(場面の切り替え効果): 左の「トランジション」から、クリップのつなぎ目へ<strong>ドラッグ</strong>します。長さは右のパネルで変えます。外すときは、選んで <kbd>Delete</kbd>。</li>
+    <li><strong>動き</strong>(登場・退場): 右の「アニメーション」タブで選びます。</li>
+    <li><strong>手ぶれ補正・逆再生</strong>: クリップを右クリックして選びます。</li>
+  </ul>
+  <figure>
+    <img src="img/s_g_trans_applied.webp" width="1400" height="875" alt="トランジションをつなぎ目に置いたところ" loading="lazy">
+  </figure>
+  </section>
+  <section class="topic rise">
+  <h3 id="packs">配布されている素材を入れる</h3>
+  <p>左の「インポート」の<strong>「インストール済み」</strong>に、素材のファイルやフォルダーを入れます。ZIP のままでも入ります。入れた素材は、どのプロジェクトでも使えます。</p>
+  <ul>
+    <li><strong>入れられるもの</strong>: 重ねる映像(光・炎・煙など)、オープニング、トランジション、フィルター(.cube / .3dl)、効果音・音楽、画像・動画、フォント。</li>
+    <li><strong>入れられないもの</strong>: ほかのソフト専用のファイル(.mogrt / .aep / .prproj / .drfx など)、RAR、7z。</li>
+  </ul>
+  <p>使ってよい範囲は、素材を配っているところの決まりを確かめてください。</p>
+  </section>
+  <section class="topic rise">
+  <h3 id="ratio">縦型や正方形にする</h3>
+  <p>「設定」→<strong>「画面比率とサイズ」</strong>で選びます。YouTube なら 16:9、ショート動画なら 9:16 です。余った部分の背景は、色・ぼかし・透明から選べます。</p>
+  <p>縦型のときは、プレビュー右上の「安全枠」で、アプリのボタンに隠れる場所を確かめられます。</p>
+  </section>
+  <section class="topic rise">
+  <h3 id="details">もっと細かく</h3>
+  <ul>
+    <li><strong>曲に合わせて切る</strong>: 右クリックの「曲の拍に目印…」「盛り上がりに目印…」で、切る場所の目安が付きます。</li>
+    <li><strong>映像を止める</strong>: 右クリックの「再生ヘッドに静止画を入れる」。</li>
+    <li><strong>一部だけ見せる</strong>: 「動画」タブの「マスク」。</li>
+    <li><strong>時間で変化させる</strong>: 項目の左の「◇」を押すと、その時刻の値を覚えます。</li>
+    <li><strong>クリップを1つにまとめる</strong>: 複数選んで、右クリックの「複合クリップにする」。</li>
+  </ul>
+  </section>
+</section>
+
+<section class="chapter">
+  <header class="chapter__head rise">
+    <div>
+      <p class="chapter__no">05</p>
+      <h2 id="record">録画・録音</h2>
+    </div>
+  </header>
+  <section class="topic rise">
+  <h3 id="screen">パソコンの画面を録画する</h3>
+  <ol class="steps">
+    <li>「メディア」の<strong>「画面を録画」</strong>を押します。</li>
+    <li>録画する画面かウィンドウを選びます。一部だけ録りたいときは<strong>「範囲を選ぶ」</strong>を押して、ドラッグで四角を決めます。</li>
+    <li>マウスポインタ、マイク、パソコンの音を、必要ならチェックします。</li>
+    <li><strong>「録画開始」</strong>を押します。終わったら<strong>「停止」</strong>を押します。途中で<strong>「一時停止」</strong>もできます。</li>
+  </ol>
+  <figure class="shot--dialog">
+    <img src="img/s_k_record.webp" width="690" height="779" alt="画面を録画の設定画面" loading="lazy">
+  </figure>
+  <p>録画は素材に自動で追加されます。パソコンの音が録れないときは、画面に理由が出ます。</p>
+  </section>
+  <section class="topic rise">
+  <h3 id="voice">ナレーションを録音する</h3>
+  <p>声を入れたい位置に再生ヘッドを動かし、「メディア」の<strong>「ナレーションを録音」</strong>を押します。マイクを選んで<strong>「録音開始」</strong>。映像を見ながら話して、終わったら<strong>「録音を停止」</strong>を押します。録った声は雑音を減らしてから置きます。</p>
+  </section>
+</section>
+
+<section class="chapter">
+  <header class="chapter__head rise">
+    <div>
+      <p class="chapter__no">06</p>
+      <h2 id="voices">声</h2>
+      <p>声の機能は、Vermeer だけでは使えません。下のソフトを、パソコンに入れて使います。声も文章も、パソコンの外へは送りません。</p>
+    </div>
+  </header>
+  <section class="topic rise">
+  <h3 id="convert">動画の声を、別の声に変える</h3>
+  <p>用意するものは2つです。</p>
+  <table>
+    <tr><th>用意するもの</th><th>中身</th></tr>
+    <tr><td>声のデータ</td><td>変えたい声を学習させたファイル(<code>.pth</code>)。同じ声の <code>.index</code> ファイルがあれば一緒に使います(なくても変えられます)。</td></tr>
+    <tr><td>声を変えるソフト</td><td>Applio か RVC WebUI のどちらか。声のデータだけでは音が出ないので、動かすソフトが必要です。</td></tr>
+  </table>
+  <ol class="steps">
+    <li>「設定」→<strong>「声の変換設定」</strong>で<strong>「自動で探す」</strong>を押し、「保存」します。見つからないときは、ソフトと声のデータがあるフォルダを指定します。最初の1回だけです。</li>
+    <li>声を変えたいクリップを選んで、「音声」タブの<strong>「声を変える…」</strong>を押します。</li>
+    <li>声と音程を選んで、<strong>「この声にする」</strong>を押します。</li>
+  </ol>
+  <p>新しい声のクリップが追加され、元の声は消音になります。</p>
+  </section>
+  <section class="topic rise">
+  <h3 id="speak">字幕を読み上げる</h3>
+  <p>次のどちらかを使います。</p>
+  <table>
+    <tr><th>使う声</th><th>用意するもの</th></tr>
+    <tr><td>最初からあるキャラクターの声</td><td><a href="https://voicevox.hiroshiba.jp/">VOICEVOX</a>。入れて、<strong>起動したまま</strong>にします。声の学習はいりません。</td></tr>
+    <tr><td>自分で学習させた声</td><td>GPT-SoVITS と、それで学習させた声。</td></tr>
+  </table>
+  <p>声を変えるための声のデータは、読み上げには使えません。</p>
+  <ol class="steps">
+    <li>「設定」→<strong>「読み上げ設定」</strong>で、使う声を選んで「保存」します。</li>
+    <li>左の「テキスト」→<strong>「読み上げ」</strong>を開きます。</li>
+    <li><strong>「すべての字幕を読ませる」</strong>か<strong>「選択中の字幕を読ませる」</strong>を押します。</li>
+  </ol>
+  <p>声は字幕の時刻に合わせて並びます。読みを直したいときは、字幕を1つ選んで、下の欄に読ませたい文を書きます。</p>
+  <div class="warn">
+    <p><strong>声を使う前に、その声の利用規約を確かめてください。</strong>本人の許可がない声は使わないでください。VOICEVOX を使った動画には「VOICEVOX:キャラ名」の表記が必要です。</p>
+  </div>
+  </section>
+</section>
+
+<section class="chapter">
+  <header class="chapter__head rise">
+    <div>
+      <p class="chapter__no">07</p>
+      <h2 id="repeat">同じ作業をくり返す</h2>
+    </div>
+  </header>
+  <section class="topic rise">
+  <h3 id="actions">同じ加工を、ほかの動画にも使う</h3>
+  <p><strong>1回だけ使うなら「加工だけ貼り付け」</strong></p>
+  <ol class="steps">
+    <li>加工したクリップを選んで、<kbd>Ctrl</kbd>+<kbd>C</kbd> を押します。</li>
+    <li>同じ加工をしたいクリップを選んで、<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd> を押します。</li>
+    <li>写したくない加工のチェックを外して、「貼り付け」を押します。</li>
+  </ol>
+  <p><strong>何度も使うなら「アクション」</strong></p>
+  <ol class="steps">
+    <li>加工したクリップを選びます。</li>
+    <li>左の「アクション」→<strong>「今の加工を保存」</strong>を押します。掛けた加工が並びます。</li>
+    <li>「手順を追加」で、無音部分のカットや自動字幕なども足せます。</li>
+    <li>名前を付けて<strong>「保存」</strong>を押します。</li>
+    <li>次からは、クリップを選んでアクションの名前を押すだけです。別のプロジェクトでも使えます。</li>
+  </ol>
+  <figure>
+    <img src="img/s_action_run.webp" width="1400" height="875" alt="左に保存したアクションが並び、選んだクリップに同じ加工が掛かっている" loading="lazy">
+  </figure>
+  <p>これから行う操作を覚えさせるときは、<strong>「操作を記録」</strong>を押してから編集し、終わったら「記録を停止」を押します。手で切った位置、重ねた画像や動画、トランジションは覚えません。</p>
+  </section>
+  <section class="topic rise">
+  <h3 id="batch">何本もの動画を、まとめて処理する</h3>
+  <p>左の「アクション」の<strong>「動画をまとめて処理」</strong>を押します。アクションと動画を選んで「開始」を押すと、1本ずつ別のファイルに書き出します。</p>
+  </section>
+  <section class="topic rise">
+  <h3 id="reuse">設定や編集を使い回す</h3>
+  <ul>
+    <li><strong>設定だけ使い回す</strong>: 右の設定の下にある保存ボタンで、左の「プリセット」に入ります。</li>
+    <li><strong>編集を残して動画だけ入れ替える</strong>: 右クリックの「素材を差し替え…」。</li>
+  </ul>
+  </section>
+  <section class="topic rise">
+  <h3 id="claude">Claude に話しかけて編集する</h3>
+  <p>パソコンに Claude Desktop が入っていると、字幕の直しや翻訳、無音のカット、チャプター作りなどを、言葉で頼めます。</p>
+  <ol class="steps">
+    <li>「設定」→<strong>「Claude と連携」</strong>を開いて、「オン」にします。</li>
+    <li><strong>「Claude に追加」</strong>を押します。</li>
+    <li>Vermeer でプロジェクトを開いたまま、Claude Desktop で頼みます。</li>
+  </ol>
+  <p>Claude の編集は、「元に戻す」で戻せます。オンの間は、字幕の文字とクリップの並びが Anthropic に送られます。動画・音声・画像は送りません。<a href="privacy.html">プライバシー</a></p>
+  </section>
+</section>
+
+<section class="chapter">
+  <header class="chapter__head rise">
+    <div>
+      <p class="chapter__no">08</p>
+      <h2 id="output">書き出す・投稿する</h2>
+    </div>
+  </header>
+  <section class="topic rise">
+  <h3 id="queue">何本も続けて書き出す(予約)</h3>
+  <ol class="steps">
+    <li>「書き出し」の画面で設定を選び、<strong>「予約に追加…」</strong>を押して、保存する場所と名前を決めます。</li>
+    <li>書き出したい分だけ、くり返します。別のプロジェクトも予約できます。</li>
+    <li><strong>「ファイル」→「書き出しの予約」</strong>を開いて、「順番に書き出す」を押します。</li>
+  </ol>
+  <figure class="shot--dialog">
+    <img src="img/s_queue.webp" width="690" height="327" alt="書き出しの予約の画面。2本が待機中で並んでいる" loading="lazy">
+  </figure>
+  <p>予約したあとで編集しても、予約したときの内容で書き出します。アプリを閉じても、予約は残ります。</p>
+  </section>
+  <section class="topic rise">
+  <h3 id="copy">切っただけの動画を、速く書き出す</h3>
+  <p>「種類」で<strong>「ストリームコピー」</strong>を選ぶと、元の動画をそのまま切ってつなぎます。速く、画質も元のままです。</p>
+  <ul>
+    <li>使えるのは<strong>切る・つなぐだけ</strong>のときです。文字や効果などがあると選べません。</li>
+    <li>切る位置が、少し(1〜2秒ほど)手前にずれることがあります。ずれる長さは、書き出す前に出ます。</li>
+  </ul>
+  </section>
+  <section class="topic rise">
+  <h3 id="size">ファイルの大きさを決めて書き出す</h3>
+  <p>メールや SNS の容量に合わせたいときは、書き出しの「画質」で<strong>「サイズで指定」</strong>を選び、ファイルの大きさ(MB)を入れます。</p>
+  </section>
+  <section class="topic rise">
+  <h3 id="chapters">YouTube のチャプターを作る</h3>
+  <ol class="steps">
+    <li>場面の始まりごとに <kbd>M</kbd> を押して、目印を付けます。</li>
+    <li>タイムラインの目印をダブルクリックして、場面の名前を付けます。</li>
+    <li>「編集」→<strong>「YouTubeのチャプター…」</strong>を開いて「コピー」を押し、YouTube の概要欄に貼ります。</li>
+  </ol>
+  <p>YouTube の決まりで、チャプターは3つ以上、1つ10秒以上必要です。足りないときは画面に出ます。</p>
+  </section>
+  <section class="topic rise">
+  <h3 id="still">いまの1コマを画像で保存する</h3>
+  <p>プレビューの下の<strong>カメラのボタン</strong>(<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd>)を押すと、見ている1コマが PNG 画像で保存されます。</p>
+  </section>
+</section>
+
+<section class="chapter">
+  <header class="chapter__head rise">
+    <div>
+      <p class="chapter__no">09</p>
+      <h2 id="keys">ショートカット</h2>
+    </div>
+  </header>
+  <section class="topic rise">
+  <table>
+    <tr><th>キー</th><th>はたらき</th></tr>
+    <tr><td><kbd>Space</kbd></td><td>再生・停止</td></tr>
+    <tr><td><kbd>←</kbd> <kbd>→</kbd></td><td>1コマ戻る・進む(<kbd>Shift</kbd> を足すと1秒)</td></tr>
+    <tr><td><kbd>Ctrl</kbd>+<kbd>K</kbd></td><td>クリップを分割</td></tr>
+    <tr><td><kbd>Q</kbd> / <kbd>W</kbd></td><td>再生ヘッドより前 / うしろを切り落とす</td></tr>
+    <tr><td><kbd>Delete</kbd></td><td>選んだクリップを削除</td></tr>
+    <tr><td><kbd>Ctrl</kbd>+<kbd>Z</kbd> / <kbd>Ctrl</kbd>+<kbd>Y</kbd></td><td>元に戻す / やり直す</td></tr>
+    <tr><td><kbd>Ctrl</kbd>+<kbd>C</kbd> / <kbd>X</kbd> / <kbd>V</kbd></td><td>コピー / 切り取り / 貼り付け</td></tr>
+    <tr><td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd></td><td>加工だけ貼り付け</td></tr>
+    <tr><td><kbd>Ctrl</kbd>+<kbd>D</kbd></td><td>複製</td></tr>
+    <tr><td><kbd>Ctrl</kbd>+<kbd>S</kbd></td><td>保存</td></tr>
+    <tr><td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd></td><td>いまの1コマを画像で保存</td></tr>
+    <tr><td><kbd>Ctrl</kbd>+<kbd>I</kbd></td><td>素材を読み込む</td></tr>
+    <tr><td><kbd>M</kbd></td><td>目印を付ける</td></tr>
+    <tr><td><kbd>S</kbd></td><td>隙間を自動で詰める・詰めないの切り替え</td></tr>
+    <tr><td><kbd>=</kbd> <kbd>-</kbd></td><td>タイムラインの拡大・縮小</td></tr>
+  </table>
+  <p>全部の一覧は「設定」→<strong>「ショートカット」</strong>にあります。キーは好きなものに変えられます。</p>
+  </section>
+</section>
+</main>
+<footer class="site-footer">
+  <p>Vermeer · Copyright (c) 2026 Moyako Dev Studio</p>
+  <p>
+    <a href="license.html">利用規約</a> ·
+    <a href="privacy.html">プライバシー</a> ·
+    <a href="guide.html#report">不具合の報告・質問</a> ·
+    <a href="oss.html">ライセンス情報</a>
+  </p>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>

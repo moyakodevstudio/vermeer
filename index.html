@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vermeer</title>
+  <meta name="description" content="Windows 用の無料の動画編集ソフト。画面の一部だけのぼかし・モザイクもできます。">
+  <link rel="icon" href="favicon.png">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("js");setTimeout(function(){if(!window.vmShown)document.documentElement.classList.remove("js")},3000)</script>
+</head>
+<body class="home">
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="brand" href="index.html" aria-current="page"><img class="brand__icon" src="img/logo.png" alt="" width="32" height="32">Vermeer</a>
+    <nav class="site-nav" aria-label="メニュー">
+      <a href="index.html" aria-current="page">ダウンロード</a>
+      <a href="guide.html">はじめての使い方</a>
+      <a href="howto.html">やりたいこと別</a>
+    </nav>
+  </div>
+</header>
+
+<main class="home__main">
+  <section class="opening">
+    <video class="opening__film" data-film autoplay muted loop playsinline preload="auto" data-sky data-src="video/aurora.mp4" data-poster="img/aurora.webp" data-alt-src="video/sky.mp4" data-alt-poster="img/sky.webp" aria-hidden="true"></video>
+    <div class="opening__inner">
+      <p class="opening__kind rise" style="--d:.1s">Windows 用の無料動画編集ソフト</p>
+      <h1 class="opening__title rise" style="--d:.25s"><span>Vermeer</span></h1>
+      <p class="opening__copy rise" style="--d:.5s">やりたい編集が、<wbr>ぜんぶできる。</p>
+      <p class="opening__get rise" style="--d:.75s"><a class="button" href="https://github.com/moyakodevstudio/vermeer/releases/latest/download/Vermeer-setup.exe">ダウンロード</a> <span>無料 · 約65MB · Windows 11</span></p>
+      <p class="small rise" style="--d:.85s" data-latest-version data-repo="moyakodevstudio/vermeer"></p>
+      <p class="small rise" style="--d:.9s"><a href="#before">はじめて開くときの注意</a></p>
+    </div>
+  </section>
+
+  <section class="stage">
+    <figure class="screen" data-tilt>
+      <video data-film muted loop playsinline preload="none" poster="img/edit.webp" src="video/edit.mp4" width="1280" height="800" aria-label="Vermeer で夕日の映像を分割して、いらないところを消している様子"></video>
+    </figure>
+    <p class="stage__note rise">実際の編集画面です。</p>
+  </section>
+
+  <section class="strip rise" aria-label="編集している様子">
+    <div class="strip__run">
+      <figure class="strip__item"><video data-film muted loop playsinline preload="none" poster="img/w_cut.webp" src="video/w_cut.mp4" width="800" height="500" aria-label="分割して切る操作の録画"></video><figcaption>分割して切る</figcaption></figure>
+      <figure class="strip__item"><video data-film muted loop playsinline preload="none" poster="img/w_text.webp" src="video/w_text.mp4" width="800" height="500" aria-label="字を入れる操作の録画"></video><figcaption>字を入れる</figcaption></figure>
+      <figure class="strip__item"><video data-film muted loop playsinline preload="none" poster="img/w_color.webp" src="video/w_color.mp4" width="800" height="500" aria-label="色を変える操作の録画"></video><figcaption>色を変える</figcaption></figure>
+      <figure class="strip__item"><video data-film muted loop playsinline preload="none" poster="img/w_trans.webp" src="video/w_trans.mp4" width="800" height="500" aria-label="場面をつなぐ操作の録画"></video><figcaption>場面をつなぐ</figcaption></figure>
+      <figure class="strip__item"><video data-film muted loop playsinline preload="none" poster="img/w_vert.webp" src="video/w_vert.mp4" width="800" height="500" aria-label="縦型にする操作の録画"></video><figcaption>縦型にする</figcaption></figure>
+      <figure class="strip__item"><video data-film muted loop playsinline preload="none" poster="img/w_follow.webp" src="video/w_follow.mp4" width="800" height="500" aria-label="ぼかしが追いかける操作の録画"></video><figcaption>ぼかしが追いかける</figcaption></figure>
+      <figure class="strip__item strip__copy" aria-hidden="true"><video data-film muted loop playsinline preload="none" poster="img/w_cut.webp" src="video/w_cut.mp4" width="800" height="500" aria-hidden="true"></video><figcaption>分割して切る</figcaption></figure>
+      <figure class="strip__item strip__copy" aria-hidden="true"><video data-film muted loop playsinline preload="none" poster="img/w_text.webp" src="video/w_text.mp4" width="800" height="500" aria-hidden="true"></video><figcaption>字を入れる</figcaption></figure>
+      <figure class="strip__item strip__copy" aria-hidden="true"><video data-film muted loop playsinline preload="none" poster="img/w_color.webp" src="video/w_color.mp4" width="800" height="500" aria-hidden="true"></video><figcaption>色を変える</figcaption></figure>
+      <figure class="strip__item strip__copy" aria-hidden="true"><video data-film muted loop playsinline preload="none" poster="img/w_trans.webp" src="video/w_trans.mp4" width="800" height="500" aria-hidden="true"></video><figcaption>場面をつなぐ</figcaption></figure>
+      <figure class="strip__item strip__copy" aria-hidden="true"><video data-film muted loop playsinline preload="none" poster="img/w_vert.webp" src="video/w_vert.mp4" width="800" height="500" aria-hidden="true"></video><figcaption>縦型にする</figcaption></figure>
+      <figure class="strip__item strip__copy" aria-hidden="true"><video data-film muted loop playsinline preload="none" poster="img/w_follow.webp" src="video/w_follow.mp4" width="800" height="500" aria-hidden="true"></video><figcaption>ぼかしが追いかける</figcaption></figure>
+    </div>
+  </section>
+
+  <p class="words">
+    <span class="rise">切る。</span>
+    <span class="rise" style="--d:.15s">隠す。</span>
+    <span class="rise" style="--d:.3s">字を入れる。</span>
+    <span class="rise" style="--d:.45s">色をつける。</span>
+  </p>
+
+  <section class="story">
+    <div class="story__text rise">
+      <p class="story__no">01</p>
+      <h2>隠したいところだけ、ぼかす</h2>
+      <p>顔や名前に、ぼかしやモザイクをかけます。動いても自動で追いかけます。映った顔をまとめてぼかし、ぼかさない人を選ぶこともできます。</p>
+      <p><a href="howto.html#blur">使い方を見る</a></p>
+    </div>
+    <figure class="screen story__media rise rise--right">
+      <video data-film muted loop playsinline preload="none" poster="img/blur.webp" src="video/blur.mp4" width="1280" height="800" aria-label="走っている車にぼかしをかけて、追いかけさせている様子"></video>
+    </figure>
+  </section>
+
+  <section class="story story--flip">
+    <div class="story__text rise">
+      <p class="story__no">02</p>
+      <h2>色と文字で、雰囲気を変える</h2>
+      <p>フィルター、場面の切り替え、文字の動き。選んで置くだけで、その場で見た目が変わります。</p>
+      <p><a href="howto.html">使い方を見る</a></p>
+    </div>
+    <figure class="screen story__media rise rise--left">
+      <video data-film muted loop playsinline preload="none" poster="img/look.webp" src="video/look.mp4" width="1280" height="800" aria-label="コーヒーの映像の色を変え、湖の映像に文字を入れている様子"></video>
+    </figure>
+  </section>
+
+  <section class="story">
+    <div class="story__text rise">
+      <p class="story__no">03</p>
+      <h2>いらないところを、まとめて切る</h2>
+      <p>音のない間や「えー」「あのー」を探して、一度に切れます。長い動画を、場面ごとに分けることもできます。</p>
+      <p><a href="howto.html#cut">使い方を見る</a></p>
+    </div>
+    <img class="story__media screen rise rise--right" src="img/s_l02_clip_menu.webp" width="1200" height="750" alt="右クリックのメニュー。無音部分、文字起こし、「えー」「あのー」、場面の変わり目の4つが赤い枠で示されている" loading="lazy">
+  </section>
+
+  <section class="trio">
+    <article class="rise">
+      <img src="img/s_k_record.webp" width="690" height="779" alt="画面録画の設定画面" loading="lazy">
+      <h3>画面を録画して、そのまま編集</h3>
+      <p>パソコンの画面を録画できます。マイクの声とパソコンの音も入ります。</p>
+      <p><a href="howto.html#screen">使い方を見る</a></p>
+    </article>
+    <article class="rise" style="--d:.15s">
+      <img src="img/s_action_steps.webp" width="690" height="521" alt="アクションの保存画面。変形、フィルター、無音部分をカット、自動字幕が順に並んでいる" loading="lazy">
+      <h3>いつもの加工を、ボタン1つで</h3>
+      <p>1本に掛けた加工を「アクション」として保存すると、次の動画からはボタン1つで同じ仕上がりになります。何本もまとめて処理できます。</p>
+      <p><a href="howto.html#actions">使い方を見る</a></p>
+    </article>
+    <article class="rise" style="--d:.3s">
+      <img src="img/s_j_export1.webp" width="690" height="687" alt="書き出しの設定画面" loading="lazy">
+      <h3>きれいなまま書き出し</h3>
+      <p>4K・8K や、画質を落とさない書き出しも選べます。切ってつなぐだけなら、元の画質のまま短い時間で終わります。何本も予約して、続けて書き出せます。</p>
+      <p><a href="howto.html#output">使い方を見る</a></p>
+    </article>
+  </section>
+
+  <div class="wrap">
+  <h2 class="rise">ほかにも</h2>
+  <dl class="list list--cards">
+    <div class="rise"><dt>自動字幕</dt><dd>話し声を聞き取って、字幕にします。字幕ファイルの読み込みと保存もできます。</dd></div>
+    <div class="rise"><dt>声を変える</dt><dd>用意した声のデータを使って、動画の声を別の声に変えます。<a href="howto.html#convert">必要なもの</a></dd></div>
+    <div class="rise"><dt>文字の読み上げ</dt><dd>字幕を、VOICEVOX などの声で読み上げます。<a href="howto.html#speak">必要なもの</a></dd></div>
+    <div class="rise"><dt>矢印・図形</dt><dd>矢印、線、四角、丸で、見てほしいところを示します。</dd></div>
+    <div class="rise"><dt>音を整える</dt><dd>ナレーションの録音、雑音を減らす、音量をそろえる。トラックごとの音量は、ミキサーで合わせられます。</dd></div>
+    <div class="rise"><dt>見た目を変える</dt><dd>フィルター、美肌、場面の切り替え、文字の動き。</dd></div>
+    <div class="rise"><dt>速さと動き</dt><dd>速さの変更、手ぶれ補正、逆再生。</dd></div>
+    <div class="rise"><dt>YouTube 向けの仕上げ</dt><dd>音の大きさを配信向けにそろえます。概要欄に貼るチャプターも作れます。</dd></div>
+    <div class="rise"><dt>配布素材を入れる</dt><dd>配られている効果音、重ねる映像、トランジションなどを入れて使えます。<a href="howto.html#packs">入れられるもの</a></dd></div>
+    <div class="rise"><dt>Claude に頼む</dt><dd>字幕の直しや無音のカットなどを、Claude Desktop に言葉で頼めます。<a href="howto.html#claude">使い方を見る</a></dd></div>
+  </dl>
+
+  <h2 class="rise">はじめてでも、安心して使えます</h2>
+  <ul class="rise">
+    <li>画面の案内どおりに押して覚える、チュートリアルがあります。全部の機能を試せる「機能ガイド」も、いつでも開けます。</li>
+    <li>元の動画は書き換わりません。編集の内容は自動で保存されます。</li>
+    <li>動画や音声を、外に送りません。アカウントも要りません。<a href="privacy.html">プライバシー</a></li>
+  </ul>
+
+  <h2 id="before">ダウンロードの前に</h2>
+  <h3>動作環境</h3>
+  <ul>
+    <li>Windows 11(64ビット)。Windows 10 では確かめていません。</li>
+    <li>空き容量 約250MB(自動字幕などを使うときは、さらに約490MB)。</li>
+  </ul>
+  <h3>はじめて開くとき</h3>
+  <div class="warn">
+    <p><strong>「WindowsによってPCが保護されました」と出ます。</strong></p>
+    <p><strong>「詳細情報」→「実行」</strong>を押すと進めます。ウイルスが見つかったという意味ではありません。</p>
+  </div>
+  </div>
+
+  <section class="closing">
+    <video class="closing__film" data-film muted loop playsinline preload="none" data-sky data-src="video/aurora.mp4" data-poster="img/aurora.webp" data-alt-src="video/sky.mp4" data-alt-poster="img/sky.webp" aria-hidden="true"></video>
+    <div class="closing__inner rise">
+      <p class="closing__copy">やりたい編集が、<wbr>ぜんぶできる。</p>
+      <p><a class="button" href="https://github.com/moyakodevstudio/vermeer/releases/latest/download/Vermeer-setup.exe">ダウンロード</a> <a class="button button--quiet" href="guide.html">はじめての使い方</a></p>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <p>Vermeer · Copyright (c) 2026 Moyako Dev Studio</p>
+  <p>
+    <a href="license.html">利用規約</a> ·
+    <a href="privacy.html">プライバシー</a> ·
+    <a href="guide.html#report">不具合の報告・質問</a> ·
+    <a href="oss.html">ライセンス情報</a>
+  </p>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>
