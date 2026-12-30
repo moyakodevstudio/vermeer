@@ -129,3 +129,43 @@
     if (location.hash) history.replaceState(null, "", location.pathname + location.search);
   });
 })();
+
+// The report form (scripts/report-inbox.gs). Sent as plain text, which is
+// what lets a page post to Apps Script and still read the answer.
+(function () {
+  var form = document.querySelector("[data-report]");
+  if (!form) return;
+  var text = document.getElementById("report-text");
+  var email = document.getElementById("report-email");
+  var button = form.querySelector("button");
+  var said = form.querySelector("[data-said]");
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    if (button.disabled || !text.value.trim()) return;
+    button.disabled = true;
+    said.textContent = "送っています…";
+    fetch(form.getAttribute("data-report"), {
+      method: "POST",
+      body: JSON.stringify({ text: text.value, email: email.value, app: "サイト", windows: "" }),
+    })
+      .then(function (response) {
+        return response.text();
+      })
+      .then(function (word) {
+        if (word.trim() === "ok") {
+          form.reset();
+          said.textContent = "送りました";
+        } else if (word.trim() === "full") {
+          said.textContent = "今日は受け付けられる数を超えました。明日もう一度お試しください";
+        } else {
+          throw new Error("refused");
+        }
+      })
+      .catch(function () {
+        said.textContent = "送れませんでした。時間をおいてお試しください";
+      })
+      .then(function () {
+        button.disabled = false;
+      });
+  });
+})();

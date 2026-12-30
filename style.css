@@ -1225,3 +1225,28 @@ html:has(body.howto) {
     animation: none;
   }
 }
+
+.report {
+  display: grid;
+  gap: 10px;
+}
+
+.report textarea,
+.report input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--panel);
+  color: var(--text);
+  font: inherit;
+}
+
+.report textarea {
+  resize: vertical;
+}
+
+.report .button {
+  justify-self: start;
+}

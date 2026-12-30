@@ -4,7 +4,7 @@
 
 - **ダウンロード**: [最新版をダウンロード](https://github.com/moyakodevstudio/vermeer/releases/latest/download/Vermeer-setup.exe)
 - **使い方ガイド・説明**: https://moyakodevstudio.github.io/vermeer/
-- **不具合の報告・質問**: [Issues](https://github.com/moyakodevstudio/vermeer/issues)
+- **不具合の報告**: https://moyakodevstudio.github.io/vermeer/report.html
 - **利用規約**: [LICENSE](LICENSE)(無料で使えます。再配布・改変・販売は許可していません)
 
 このリポジトリは、配布(インストーラー・サイト)のためのものです。

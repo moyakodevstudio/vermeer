@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>不具合の報告 — Vermeer</title>
+  <meta name="description" content="Vermeer の不具合を報告できます。">
+  <link rel="icon" href="favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="brand" href="index.html"><img class="brand__icon" src="img/logo.png" alt="" width="32" height="32">Vermeer</a>
+    <nav class="site-nav" aria-label="メニュー">
+      <a href="index.html">ダウンロード</a>
+      <a href="guide.html">はじめての使い方</a>
+      <a href="howto.html">やりたいこと別</a>
+    </nav>
+  </div>
+</header>
+
+<main class="doc">
+  <h1>不具合の報告</h1>
+  <p>アプリが開けるときは、<strong>「設定」→「不具合の報告」</strong>からも送れます。</p>
+  <form class="report" data-report="https://script.google.com/macros/s/AKfycbx0QUwzyLeB0b_3PInHhKBUS7pMqUU8yDxja_D6UCashubqaBDfMKSgEsY7cWvI4_Fp/exec">
+    <label for="report-text">内容</label>
+    <textarea id="report-text" rows="8" maxlength="4000" required placeholder="何をしたら、どうなったか"></textarea>
+    <label for="report-email">メールアドレス</label>
+    <input id="report-email" type="email" maxlength="254" autocomplete="email">
+    <p>個別の返信は行っておりません。パスワードなどの個人の情報は書かないでください。</p>
+    <button class="button" type="submit">送る</button>
+    <p role="status" data-said></p>
+  </form>
+</main>
+<footer class="site-footer">
+  <p>Vermeer · Copyright (c) 2026 Moyako Dev Studio</p>
+  <p>
+    <a href="license.html">利用規約</a> ·
+    <a href="privacy.html">プライバシー</a> ·
+    <a href="report.html">不具合の報告</a> ·
+    <a href="oss.html">ライセンス情報</a>
+  </p>
+</footer>
+
+<script src="site.js" defer></script>
+</body>
+</html>
